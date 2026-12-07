@@ -1,0 +1,301 @@
+﻿id_caso,fecha_registro,fecha_cierre,ramo,tipo_caso,canal,region,analista,estado,dias_gestion,sla_meta_dias,fuera_sla,monto_solicitado_pen,monto_aprobado_pen
+CAS-20260001,2026-11-11,2026-11-14,Vehicular,Siniestro parcial,call center,Lima,Carlos Quispe,Cerrado,3,5,No,10772.19,0.0
+CAS-20260002,2026-09-03,,Vehicular,Robo de accesorios,App Móvil,Arequipa,Valeria Huamán,Observado,14,5,Sí,4240.78,0.0
+CAS-20260003,2026-09-05,2026-09-16,Vehicular,Robo de accesorios,Call Center,Lima,Carlos Quispe,Aprobado,11,5,Sí,2154.01,1507.81
+CAS-20260004,2026-10-16,2026-10-29,Vida,Solicitud de beneficio,App Móvil,Lima,Diego Mendoza,Cerrado,13,10,Sí,4861.21,0.0
+CAS-20260005,2026-11-15,2026-11-18,Vida,Solicitud de beneficio,App Móvil,Lima,Carlos Quispe,Cerrado,3,10,No,42910.57,0.0
+CAS-20260006,2026-09-25,2026-10-04,Hogar,Cerrajero de emergencia,Web Clientes,Cusco,Carlos Quispe,Cerrado,9,5,Sí,8466.57,0.0
+CAS-20260007,2026-09-26,2026-10-04,Vehicular,Robo de accesorios,Web Clientes,Lima,Diego Mendoza,Cerrado,8,5,Sí,12433.44,0.0
+CAS-20260008,2026-09-12,2026-09-23,Vehicular,Robo de accesorios,Agencia,La Libertad,Diego Mendoza,Cerrado,11,5,Sí,4102.86,0.0
+CAS-20260009,2026-10-16,2026-10-30,Hogar,Corto circuito,App Móvil,Lima,Valeria Huamán,Cerrado,14,5,Sí,10789.2,0.0
+CAS-20260010,2026-11-27,2026-12-03,Salud,Exámenes médicos,Web Clientes,Lima,Ana Torres,Cerrado,6,7,No,5165.15,0.0
+CAS-20260011,2026-09-10,2026-09-11,Vehicular,Daño a terceros,Web Clientes,Piura,Valeria Huamán,Aprobado,1,5,No,12357.0,12357.0
+CAS-20260012,2026-10-06,2026-10-15,Vida,Solicitud de beneficio,Web Clientes,Lima,Carlos Quispe,Cerrado,9,10,No,48622.52,0.0
+CAS-20260013,2026-08-28,2026-09-03,Vehicular,Asistencia grúa,Agencia,Lima,Carlos Quispe,Cerrado,6,5,Sí,9870.04,0.0
+CAS-20260014,2026-11-29,2026-12-09,Vehicular,Asistencia grúa,Web Clientes,Lima,Lucía Paredes,Aprobado,10,5,Sí,4576.33,4576.33
+CAS-20260015,2026-11-15,2026-12-01,Vehicular,Siniestro parcial,Call Center,La Libertad,Valeria Huamán,Cerrado,16,5,Sí,17061.88,0.0
+CAS-20260016,2026-11-08,2026-11-20,Hogar,Corto circuito,Broker,La Libertad,Carlos Quispe,Cerrado,12,5,Sí,5341.49,0.0
+CAS-20260017,2026-10-18,2026-10-26,Vehicular,Robo de accesorios,App Móvil,Lima,Valeria Huamán,Cerrado,8,5,Sí,476.92,0.0
+CAS-20260018,2026-08-18,,Vehicular,Robo de accesorios,App Móvil,Lima,Lucía Paredes,En revisión,4,5,No,12157.46,0.0
+CAS-20260019,2026-09-02,2026-09-16,Salud,Farmacia,App Móvil,Lima,Diego Mendoza,Cerrado,14,7,Sí,2354.59,0.0
+CAS-20260020,2026-09-09,2026-09-24,Vehicular,Siniestro parcial,App Móvil,La Libertad,Ana Torres,Cerrado,15,5,Sí,2824.22,0.0
+CAS-20260021,2026-08-21,2026-08-22,Hogar,Corto circuito,Agencia,Lima,Valeria Huamán,Cerrado,1,5,No,11632.61,0.0
+CAS-20260022,2026-12-02,2026-12-15,Salud,Exámenes médicos,Web Clientes,Lima,Diego Mendoza,Cerrado,13,7,Sí,93.84,0.0
+CAS-20260023,2026-11-01,,Hogar,Cerrajero de emergencia,Web Clientes,Piura,Valeria Huamán,Observado,5,5,No,2400.29,0.0
+CAS-20260024,2026-10-09,,Vehicular,Siniestro parcial,Call Center,Lima,Valeria Huamán,En revisión,8,5,Sí,3128.69,0.0
+CAS-20260025,2026-09-29,2026-10-07,Vehicular,Robo de accesorios,app móvil,Lima,Carlos Quispe,Cerrado,8,5,Sí,10567.92,0.0
+CAS-20260026,2026-12-06,2026-12-17,Vehicular,Daño a terceros,Call Center,Arequipa,Lucía Paredes,Cerrado,11,5,Sí,4562.81,0.0
+CAS-20260027,2026-08-10,,Vida,Actualización beneficiario,Web Clientes,La Libertad,Ana Torres,En revisión,9,10,No,49808.73,0.0
+CAS-20260028,2026-11-29,2026-12-09,Salud,Emergencia clínica,App Móvil,Lima,Ana Torres,Cerrado,10,7,Sí,1092.73,0.0
+CAS-20260029,2026-08-10,,Vida,Solicitud de beneficio,Broker,La Libertad,Valeria Huamán,En revisión,8,10,No,15669.56,0.0
+CAS-20260030,2026-08-28,2026-09-04,Salud,Emergencia clínica,App Móvil,Lima,Valeria Huamán,Cerrado,7,7,No,4687.07,0.0
+CAS-20260031,2026-08-20,,Vida,Solicitud de beneficio,Web Clientes,Cusco,Ana Torres,En revisión,4,10,No,3160.25,0.0
+CAS-20260032,2026-10-19,2026-10-22,Salud,Emergencia clínica,App Móvil,Lima,Diego Mendoza,Cerrado,3,7,No,6147.23,0.0
+CAS-20260033,2026-10-03,2026-10-13,Salud,Reembolso consulta,Agencia,Arequipa,Carlos Quispe,Cerrado,10,7,Sí,2421.06,0.0
+CAS-20260034,2026-09-23,,Vehicular,Asistencia grúa,App Móvil,Lima,Ana Torres,Observado,14,5,Sí,17538.22,0.0
+CAS-20260035,2026-08-12,2026-08-23,Salud,Exámenes médicos,Broker,La Libertad,Diego Mendoza,Cerrado,11,7,Sí,5102.92,0.0
+CAS-20260036,2026-11-28,2026-12-14,Salud,Emergencia clínica,App Móvil,La Libertad,Diego Mendoza,Cerrado,16,7,Sí,1508.02,0.0
+CAS-20260037,2026-09-06,2026-09-13,Hogar,Cerrajero de emergencia,Web Clientes,La Libertad,Carlos Quispe,Cerrado,7,5,Sí,4871.82,0.0
+CAS-20260038,2026-09-20,2026-09-24,Vehicular,Asistencia grúa,Web Clientes,Lima,Valeria Huamán,Aprobado,4,5,No,15829.73,13455.27
+CAS-20260039,2026-10-03,,Vida,Consulta de cobertura,App Móvil,Lima,Lucía Paredes,En revisión,8,10,No,6666.64,0.0
+CAS-20260040,2026-12-05,,Salud,Emergencia clínica,App Móvil,Lima,Valeria Huamán,Observado,7,7,No,2418.3,0.0
+CAS-20260041,2026-10-12,2026-10-26,Vida,Solicitud de beneficio,Web Clientes,Cusco,Lucía Paredes,Cerrado,14,10,Sí,16982.96,0.0
+  CAS-20260042  ,2026-10-26,,Salud,Exámenes médicos,Web Clientes,Piura,Carlos Quispe,En revisión,6,7,No,,0.0
+CAS-20260043,2026-10-07,2026-10-14,Vida,Consulta de cobertura,Web Clientes,Arequipa,Lucía Paredes,Cerrado,7,10,No,26047.53,0.0
+CAS-20260044,2026-09-20,2026-09-28,Salud,Reembolso consulta,App Móvil,Arequipa,Valeria Huamán,Cerrado,8,7,Sí,4399.35,0.0
+CAS-20260045,2026-10-26,,Salud,Exámenes médicos,App Móvil,Lima,Diego Mendoza,Observado,3,7,No,3003.77,0.0
+CAS-20260046,2026-12-01,,Salud,Farmacia,Web Clientes,Lima,Ana Torres,Observado,4,7,No,5077.46,0.0
+CAS-20260047,2026-10-06,2026-10-21,Hogar,Filtración de agua,Call Center,Cusco,Ana Torres,Cerrado,15,5,Sí,8060.8,0.0
+CAS-20260048,2026-10-02,,Vida,Actualización beneficiario,Call Center,La Libertad,Valeria Huamán,Observado,15,10,Sí,44963.2,0.0
+CAS-20260049,2026-11-15,,Hogar,Robo doméstico,App Móvil,Lima,Lucía Paredes,Observado,16,5,Sí,7576.97,0.0
+CAS-20260050,2026-08-19,2026-08-27,Vehicular,Asistencia grúa,App Móvil,Lima,Valeria Huamán,Cerrado,8,5,Sí,7110.57,0.0
+CAS-20260051,2026-10-01,2026-10-15,Salud,Reembolso consulta,Web Clientes,Lima,Diego Mendoza,Cerrado,14,7,Sí,2580.44,0.0
+CAS-20260052,2026-11-13,2026-11-27,Vehicular,Daño a terceros,Web Clientes,Piura,Lucía Paredes,Cerrado,14,5,Sí,9849.59,0.0
+CAS-20260053,2026-09-27,2026-10-10,Salud,Farmacia,App Móvil,Lima,Ana Torres,Cerrado,13,7,Sí,4729.24,0.0
+CAS-20260054,2026-08-19,,Salud,Reembolso consulta,Broker,Arequipa,Ana Torres,En revisión,2,7,No,5645.19,0.0
+CAS-20260055,2026-11-14,2026-11-23,Vida,Actualización beneficiario,Web Clientes,Lima,Lucía Paredes,Aprobado,9,10,No,37848.48,26493.94
+CAS-20260056,2026-09-06,,Vehicular,Daño a terceros,App Móvil,Lima,Lucía Paredes,En revisión,12,5,Sí,17246.09,0.0
+CAS-20260057,2026-09-08,2026-09-12,Vehicular,Robo de accesorios,App Móvil,Lima,Carlos Quispe,Cerrado,4,5,No,10304.06,0.0
+CAS-20260058,2026-11-16,,Vida,Actualización beneficiario,app móvil,Arequipa,Ana Torres,Observado,10,10,No,6296.84,0.0
+CAS-20260059,2026-12-07,,Vida,Solicitud de beneficio,Call Center,Piura,Diego Mendoza,Observado,3,10,No,30012.8,0.0
+CAS-20260060,2026-11-20,2026-11-22,Salud,Reembolso consulta,Call Center,Lima,Valeria Huamán,Cerrado,2,7,No,2309.05,0.0
+CAS-20260061,2026-11-22,,Vida,Consulta de cobertura,Web Clientes,Lima,Diego Mendoza,En revisión,6,10,No,48078.59,0.0
+CAS-20260062,2026-10-26,,Hogar,Corto circuito,Web Clientes,La Libertad,Lucía Paredes,Observado,16,5,Sí,5658.75,0.0
+CAS-20260063,2026-09-13,2026-09-21,Vida,Actualización beneficiario,Agencia,Cusco,Ana Torres,Aprobado,8,10,No,37773.34,0.0
+CAS-20260064,2026-10-10,2026-10-19,Hogar,Cerrajero de emergencia,App Móvil,Cusco,Carlos Quispe,Cerrado,9,5,Sí,4183.02,0.0
+CAS-20260065,2026-09-08,,Vida,Solicitud de beneficio,App Móvil,Piura,Ana Torres,Observado,16,10,Sí,28203.63,0.0
+CAS-20260066,2026-09-06,2026-09-14,Hogar,Robo doméstico,Web Clientes,Lima,Lucía Paredes,Cerrado,8,5,Sí,3778.54,0.0
+CAS-20260067,2026-09-23,,Hogar,Cerrajero de emergencia,Web Clientes,La Libertad,Lucía Paredes,Observado,9,5,Sí,3783.48,0.0
+CAS-20260068,2026-09-02,2026-09-18,Salud,Emergencia clínica,App Móvil,Lima,Carlos Quispe,Cerrado,16,7,Sí,1855.13,0.0
+CAS-20260069,2026-08-31,2026-09-05,Vida,Consulta de cobertura,Agencia,Lima,Lucía Paredes,Cerrado,5,10,No,14441.26,0.0
+CAS-20260070,2026-08-22,2026-09-01,Vida,Solicitud de beneficio,Broker,Arequipa,Diego Mendoza,Aprobado,10,10,No,24000.45,16800.31
+CAS-20260071,2026-09-29,,Vehicular,Asistencia grúa,Broker,Lima,Ana Torres,En revisión,9,5,Sí,11459.72,0.0
+CAS-20260072,2026-11-14,2026-11-22,Salud,Emergencia clínica,App Móvil,Lima,Valeria Huamán,Cerrado,8,7,Sí,5059.95,0.0
+CAS-20260073,2026-10-20,,Hogar,Cerrajero de emergencia,Agencia,Piura,Lucía Paredes,En revisión,9,5,Sí,11527.29,0.0
+CAS-20260074,2026-08-31,,Salud,Exámenes médicos,App Móvil,Lima,Carlos Quispe,En revisión,2,7,No,97.18,0.0
+CAS-20260075,2026-11-06,2026-11-09,Hogar,Cerrajero de emergencia,App Móvil,Lima,Lucía Paredes,Aprobado,3,5,No,8295.51,7051.18
+CAS-20260076,2026-12-03,2026-12-08,Salud,Farmacia,App Móvil,Lima,Carlos Quispe,Cerrado,5,7,No,538.45,0.0
+CAS-20260077,2026-10-04,2026-10-14,Vida,Solicitud de beneficio,Call Center,Arequipa,Lucía Paredes,Cerrado,10,10,No,35286.95,0.0
+CAS-20260078,2026-11-11,2026-11-20,Hogar,Robo doméstico,App Móvil,Lima,Diego Mendoza,Cerrado,9,5,Sí,456.5,0.0
+CAS-20260079,2026-10-08,,Vehicular,Asistencia grúa,Call Center,La Libertad,Carlos Quispe,En revisión,7,5,Sí,16518.68,0.0
+CAS-20260080,2026-09-20,2026-09-24,Hogar,Robo doméstico,Broker,Lima,Diego Mendoza,Cerrado,4,5,No,10314.14,0.0
+CAS-20260081,2026-08-13,,Hogar,Cerrajero de emergencia,Call Center,Lima,Valeria Huamán,En revisión,5,5,No,3140.93,0.0
+CAS-20260082,2026-08-15,2026-08-27,Hogar,Filtración de agua,Call Center,Lima,Diego Mendoza,Cerrado,12,5,Sí,7528.21,0.0
+CAS-20260083,2026-10-04,2026-10-20,Hogar,Filtración de agua,App Móvil,Lima,Lucía Paredes,Aprobado,16,5,Sí,1588.9,0.0
+CAS-20260084,2026-09-06,2026-09-10,Salud,Emergencia clínica,Call Center,Arequipa,Ana Torres,Aprobado,4,7,No,3042.5,3042.5
+CAS-20260085,2026-10-01,,Salud,Farmacia,Broker,Lima,Lucía Paredes,Observado,16,7,Sí,1644.75,0.0
+CAS-20260086,2026-11-27,2026-12-11,Hogar,Corto circuito,Broker,Lima,Carlos Quispe,Cerrado,14,5,Sí,4177.52,0.0
+CAS-20260087,2026-10-22,2026-11-07,Vida,Consulta de cobertura,App Móvil,Lima,Valeria Huamán,Aprobado,16,10,Sí,43397.77,30378.44
+CAS-20260088,2026-12-06,2026-12-13,Vida,Actualización beneficiario,Call Center,Lima,Diego Mendoza,Cerrado,7,10,No,49057.96,0.0
+CAS-20260089,2026-11-12,,Hogar,Corto circuito,Agencia,Lima,Lucía Paredes,En revisión,12,5,Sí,4667.59,0.0
+  CAS-20260090  ,2026-09-20,2026-10-05,Salud,Farmacia,Broker,Lima,Valeria Huamán,Aprobado,15,7,Sí,,504.1
+CAS-20260091,2026-10-08,,Salud,Farmacia,Agencia,Piura,Ana Torres,Observado,9,7,Sí,2253.56,0.0
+CAS-20260092,2026-09-18,,Vehicular,Asistencia grúa,Agencia,Cusco,Diego Mendoza,En revisión,12,5,Sí,8962.27,0.0
+CAS-20260093,2026-11-12,2026-11-16,Vehicular,Robo de accesorios,Call Center,Piura,Carlos Quispe,Cerrado,4,5,No,13770.53,0.0
+CAS-20260094,2026-08-14,2026-08-16,Vehicular,Daño a terceros,App Móvil,Lima,Ana Torres,Cerrado,2,5,No,5527.94,0.0
+CAS-20260095,2026-08-30,2026-09-12,Salud,Exámenes médicos,Web Clientes,Arequipa,Carlos Quispe,Cerrado,13,7,Sí,4058.54,0.0
+CAS-20260096,2026-11-02,2026-11-17,Salud,Exámenes médicos,Web Clientes,Lima,Lucía Paredes,Cerrado,15,7,Sí,5865.76,0.0
+CAS-20260097,2026-09-16,,Salud,Reembolso consulta,Web Clientes,Lima,Valeria Huamán,En revisión,6,7,No,4511.81,0.0
+CAS-20260098,2026-09-08,2026-09-20,Vida,Consulta de cobertura,Broker,Cusco,Ana Torres,Cerrado,12,10,Sí,29165.78,0.0
+CAS-20260099,2026-08-10,,Vida,Consulta de cobertura,Broker,Arequipa,Lucía Paredes,En revisión,10,10,No,39137.27,0.0
+CAS-20260100,2026-09-06,,Hogar,Cerrajero de emergencia,Agencia,Lima,Lucía Paredes,En revisión,9,5,Sí,3119.93,0.0
+CAS-20260101,2026-11-17,2026-11-29,Salud,Reembolso consulta,Broker,Arequipa,Lucía Paredes,Cerrado,12,7,Sí,4781.75,0.0
+CAS-20260102,2026-11-17,,Vida,Actualización beneficiario,Call Center,Lima,Carlos Quispe,En revisión,5,10,No,27011.77,0.0
+CAS-20260103,2026-11-12,2026-11-16,Salud,Emergencia clínica,Broker,Piura,Lucía Paredes,Aprobado,4,7,No,3086.69,3086.69
+CAS-20260104,2026-08-20,,Salud,Farmacia,Broker,La Libertad,Lucía Paredes,Observado,1,7,No,1777.82,0.0
+CAS-20260105,2026-11-22,,Vida,Solicitud de beneficio,Call Center,Lima,Diego Mendoza,En revisión,5,10,No,6308.96,0.0
+CAS-20260106,2026-10-29,,Vehicular,Asistencia grúa,Broker,Lima,Ana Torres,Observado,10,5,Sí,11809.08,0.0
+CAS-20260107,2026-09-08,2026-09-13,Vehicular,Siniestro parcial,Web Clientes,Lima,Ana Torres,Aprobado,5,5,No,7209.6,6128.16
+CAS-20260108,2026-10-26,2026-11-04,Hogar,Corto circuito,Agencia,Arequipa,Diego Mendoza,Cerrado,9,5,Sí,537.69,0.0
+CAS-20260109,2026-11-04,2026-11-16,Hogar,Robo doméstico,Broker,Cusco,Ana Torres,Cerrado,12,5,Sí,867.52,0.0
+CAS-20260110,2026-08-11,2026-08-22,Vehicular,Daño a terceros,App Móvil,Lima,Valeria Huamán,Cerrado,11,5,Sí,4648.99,0.0
+CAS-20260111,2026-09-05,,Salud,Reembolso consulta,Agencia,Arequipa,Valeria Huamán,Observado,8,7,Sí,2189.35,0.0
+CAS-20260112,2026-10-17,2026-10-23,Vehicular,Asistencia grúa,Agencia,Lima,Carlos Quispe,Cerrado,6,5,Sí,2290.2,0.0
+CAS-20260113,2026-09-19,2026-09-28,Salud,Reembolso consulta,Web Clientes,La Libertad,Valeria Huamán,Cerrado,9,7,Sí,416.4,0.0
+  CAS-20260114  ,2026-10-23,2026-10-31,Vehicular,Siniestro parcial,Web Clientes,La Libertad,Valeria Huamán,Cerrado,8,5,Sí,,0.0
+CAS-20260115,2026-11-25,2026-11-29,Vida,Actualización beneficiario,Call Center,Lima,Diego Mendoza,Cerrado,4,10,No,25023.17,0.0
+CAS-20260116,2026-09-13,,Vehicular,Siniestro parcial,Web Clientes,Lima,Carlos Quispe,En revisión,9,5,Sí,10028.49,0.0
+CAS-20260117,2026-11-26,,Vida,Actualización beneficiario,Web Clientes,Lima,Ana Torres,En revisión,12,10,Sí,28015.43,0.0
+CAS-20260118,2026-09-29,2026-10-03,Hogar,Robo doméstico,Agencia,Lima,Diego Mendoza,Cerrado,4,5,No,3853.7,0.0
+CAS-20260119,2026-08-17,2026-08-20,Vida,Actualización beneficiario,Broker,Arequipa,Diego Mendoza,Cerrado,3,10,No,5568.27,0.0
+CAS-20260120,2026-10-19,2026-10-23,Vida,Consulta de cobertura,Call Center,Arequipa,Valeria Huamán,Cerrado,4,10,No,21129.62,0.0
+CAS-20260121,2026-08-22,,Hogar,Filtración de agua,Broker,Arequipa,Lucía Paredes,En revisión,3,5,No,1983.55,0.0
+CAS-20260122,2026-10-21,2026-11-04,Vehicular,Asistencia grúa,Agencia,Lima,Lucía Paredes,Cerrado,14,5,Sí,15266.99,0.0
+CAS-20260123,2026-12-04,2026-12-05,Vehicular,Asistencia grúa,App Móvil,Lima,Lucía Paredes,Cerrado,1,5,No,3551.81,0.0
+CAS-20260124,2026-08-20,,Hogar,Filtración de agua,App Móvil,Arequipa,Ana Torres,Observado,7,5,Sí,4607.9,0.0
+CAS-20260125,2026-10-24,2026-10-26,Salud,Emergencia clínica,Web Clientes,Lima,Valeria Huamán,Cerrado,2,7,No,1078.82,0.0
+CAS-20260126,2026-10-25,2026-11-03,Vehicular,Siniestro parcial,App Móvil,Arequipa,Diego Mendoza,Cerrado,9,5,Sí,4154.79,0.0
+CAS-20260127,2026-10-10,,Vida,Actualización beneficiario,App Móvil,Arequipa,Valeria Huamán,En revisión,4,10,No,3225.45,0.0
+CAS-20260128,2026-11-14,2026-11-25,Vehicular,Siniestro parcial,App Móvil,Piura,Carlos Quispe,Cerrado,11,5,Sí,2467.72,0.0
+CAS-20260129,2026-10-12,,Hogar,Corto circuito,App Móvil,Lima,Carlos Quispe,En revisión,10,5,Sí,9703.47,0.0
+CAS-20260130,2026-10-21,2026-11-03,Vehicular,Daño a terceros,App Móvil,Piura,Lucía Paredes,Cerrado,13,5,Sí,12872.66,0.0
+CAS-20260131,2026-10-06,,Vehicular,Daño a terceros,App Móvil,Lima,Valeria Huamán,Observado,12,5,Sí,1905.49,0.0
+CAS-20260132,2026-11-28,2026-12-09,Salud,Farmacia,Call Center,Lima,Diego Mendoza,Cerrado,11,7,Sí,1502.49,0.0
+CAS-20260133,2026-09-22,,Vehicular,Siniestro parcial,Web Clientes,Lima,Lucía Paredes,Observado,5,5,No,4520.15,0.0
+CAS-20260134,2026-08-31,2026-09-16,Salud,Exámenes médicos,Call Center,La Libertad,Ana Torres,Aprobado,16,7,Sí,3058.58,0.0
+CAS-20260135,2026-10-04,2026-10-19,Hogar,Cerrajero de emergencia,Agencia,Arequipa,Carlos Quispe,Cerrado,15,5,Sí,7631.91,0.0
+CAS-20260136,2026-08-13,2026-08-23,Vehicular,Asistencia grúa,Web Clientes,Lima,Diego Mendoza,Cerrado,10,5,Sí,1704.3,0.0
+CAS-20260137,2026-10-05,2026-10-12,Vehicular,Daño a terceros,Web Clientes,Arequipa,Ana Torres,Aprobado,7,5,Sí,6024.95,4217.46
+CAS-20260138,2026-11-08,2026-11-14,Vehicular,Daño a terceros,App Móvil,Cusco,Lucía Paredes,Cerrado,6,5,Sí,1040.86,0.0
+CAS-20260139,2026-09-30,,Hogar,Corto circuito,Web Clientes,Cusco,Diego Mendoza,Observado,2,5,No,9502.34,0.0
+CAS-20260140,2026-09-10,,Vehicular,Asistencia grúa,App Móvil,Arequipa,Lucía Paredes,Observado,5,5,No,6233.84,0.0
+CAS-20260141,2026-08-25,,Salud,Emergencia clínica,Web Clientes,Arequipa,Diego Mendoza,En revisión,1,7,No,2067.52,0.0
+CAS-20260142,2026-08-20,,Vida,Consulta de cobertura,call center,Cusco,Valeria Huamán,En revisión,6,10,No,25915.94,0.0
+CAS-20260143,2026-09-02,2026-09-07,Vida,Consulta de cobertura,Broker,Lima,Diego Mendoza,Cerrado,5,10,No,8592.31,0.0
+CAS-20260144,2026-08-25,,Vehicular,Siniestro parcial,Call Center,Cusco,Valeria Huamán,En revisión,2,5,No,3213.66,0.0
+CAS-20260145,2026-10-04,,Salud,Farmacia,App Móvil,Lima,Carlos Quispe,En revisión,12,7,Sí,4885.6,0.0
+CAS-20260146,2026-09-25,,Salud,Emergencia clínica,Broker,La Libertad,Carlos Quispe,En revisión,9,7,Sí,6400.1,0.0
+  CAS-20260147  ,2026-11-21,2026-11-26,Vida,Actualización beneficiario,Web Clientes,Lima,Carlos Quispe,Cerrado,5,10,No,,0.0
+CAS-20260148,2026-11-25,2026-11-28,Hogar,Cerrajero de emergencia,Call Center,Lima,Valeria Huamán,Cerrado,3,5,No,9192.93,0.0
+CAS-20260149,2026-11-30,2026-12-01,Salud,Farmacia,App Móvil,Cusco,Diego Mendoza,Cerrado,1,7,No,2743.64,0.0
+CAS-20260150,2026-08-12,2026-08-16,Vida,Consulta de cobertura,Web Clientes,Lima,Carlos Quispe,Cerrado,4,10,No,42119.64,0.0
+CAS-20260151,2026-11-06,,Salud,Exámenes médicos,app móvil,Cusco,Diego Mendoza,Observado,16,7,Sí,2960.02,0.0
+CAS-20260152,2026-12-07,,Vehicular,Siniestro parcial,App Móvil,Cusco,Valeria Huamán,Observado,14,5,Sí,2312.45,0.0
+  CAS-20260153  ,2026-10-06,2026-10-22,Vida,Consulta de cobertura,App Móvil,Lima,Valeria Huamán,Cerrado,16,10,Sí,,0.0
+CAS-20260154,2026-09-08,,Salud,Exámenes médicos,App Móvil,Lima,Lucía Paredes,En revisión,2,7,No,4345.26,0.0
+CAS-20260155,2026-10-18,2026-11-03,Vida,Consulta de cobertura,Broker,Lima,Valeria Huamán,Cerrado,16,10,Sí,3133.19,0.0
+CAS-20260156,2026-09-22,2026-09-26,Vida,Actualización beneficiario,Call Center,Lima,Ana Torres,Cerrado,4,10,No,38803.57,0.0
+CAS-20260157,2026-11-23,,Vida,Consulta de cobertura,App Móvil,Lima,Carlos Quispe,Observado,15,10,Sí,49060.14,0.0
+CAS-20260158,2026-08-13,2026-08-15,Salud,Exámenes médicos,App Móvil,La Libertad,Diego Mendoza,Cerrado,2,7,No,5158.92,0.0
+CAS-20260159,2026-10-08,2026-10-15,Vida,Actualización beneficiario,Web Clientes,Piura,Valeria Huamán,Cerrado,7,10,No,15019.43,0.0
+CAS-20260160,2026-11-30,2026-12-15,Vehicular,Asistencia grúa,App Móvil,La Libertad,Diego Mendoza,Cerrado,15,5,Sí,16140.35,0.0
+CAS-20260161,2026-09-12,,Salud,Farmacia,Call Center,Lima,Valeria Huamán,Observado,14,7,Sí,586.71,0.0
+CAS-20260162,2026-09-17,2026-10-01,Salud,Emergencia clínica,Web Clientes,Lima,Lucía Paredes,Cerrado,14,7,Sí,1149.86,0.0
+CAS-20260163,2026-10-03,2026-10-05,Hogar,Filtración de agua,Call Center,Cusco,Valeria Huamán,Cerrado,2,5,No,1039.24,0.0
+CAS-20260164,2026-08-27,,Vida,Solicitud de beneficio,Agencia,Arequipa,Ana Torres,Observado,15,10,Sí,2705.15,0.0
+CAS-20260165,2026-08-28,,Vida,Actualización beneficiario,Web Clientes,Arequipa,Valeria Huamán,En revisión,5,10,No,19228.66,0.0
+CAS-20260166,2026-08-23,2026-08-29,Salud,Emergencia clínica,Web Clientes,Arequipa,Carlos Quispe,Cerrado,6,7,No,3283.86,0.0
+CAS-20260167,2026-10-26,2026-11-11,Vehicular,Asistencia grúa,Agencia,La Libertad,Carlos Quispe,Cerrado,16,5,Sí,3883.15,0.0
+CAS-20260168,2026-11-20,,Vehicular,Daño a terceros,App Móvil,La Libertad,Ana Torres,En revisión,5,5,No,12137.37,0.0
+CAS-20260169,2026-11-18,2026-11-26,Vida,Actualización beneficiario,Agencia,La Libertad,Carlos Quispe,Cerrado,8,10,No,6946.76,0.0
+CAS-20260170,2026-10-21,2026-10-26,Salud,Exámenes médicos,Agencia,Lima,Valeria Huamán,Cerrado,5,7,No,4008.71,0.0
+CAS-20260171,2026-09-30,,Vida,Actualización beneficiario,Broker,La Libertad,Valeria Huamán,Observado,3,10,No,7141.01,0.0
+CAS-20260172,2026-11-29,,Vehicular,Daño a terceros,Web Clientes,Lima,Carlos Quispe,Observado,6,5,Sí,13901.35,0.0
+CAS-20260173,2026-09-19,2026-09-27,Vehicular,Siniestro parcial,Web Clientes,Lima,Carlos Quispe,Aprobado,8,5,Sí,6457.31,0.0
+CAS-20260174,2026-08-25,,Vehicular,Asistencia grúa,App Móvil,Piura,Lucía Paredes,En revisión,9,5,Sí,9765.89,0.0
+CAS-20260175,2026-09-21,,Salud,Exámenes médicos,app móvil,Arequipa,Valeria Huamán,Observado,2,7,No,5378.02,0.0
+CAS-20260176,2026-10-27,,Vehicular,Asistencia grúa,Call Center,La Libertad,Diego Mendoza,En revisión,7,5,Sí,16040.79,0.0
+CAS-20260177,2026-09-16,,Vida,Actualización beneficiario,App Móvil,La Libertad,Diego Mendoza,En revisión,11,10,Sí,3935.74,0.0
+CAS-20260178,2026-11-27,,Hogar,Robo doméstico,App Móvil,Arequipa,Lucía Paredes,Observado,12,5,Sí,11708.18,0.0
+CAS-20260179,2026-08-24,2026-09-01,Vida,Solicitud de beneficio,Call Center,Lima,Diego Mendoza,Cerrado,8,10,No,7903.0,0.0
+CAS-20260180,2026-11-21,2026-12-02,Hogar,Robo doméstico,App Móvil,Cusco,Carlos Quispe,Cerrado,11,5,Sí,2399.53,0.0
+CAS-20260181,2026-12-07,2026-12-22,Hogar,Robo doméstico,Agencia,Lima,Ana Torres,Cerrado,15,5,Sí,11605.24,0.0
+CAS-20260182,2026-09-14,,Vida,Consulta de cobertura,App Móvil,Lima,Diego Mendoza,En revisión,1,10,No,22115.46,0.0
+CAS-20260183,2026-10-19,2026-10-29,Vida,Actualización beneficiario,Web Clientes,Lima,Valeria Huamán,Cerrado,10,10,No,4603.06,0.0
+CAS-20260184,2026-09-28,2026-10-09,Vida,Solicitud de beneficio,Call Center,Lima,Ana Torres,Cerrado,11,10,Sí,28333.76,0.0
+CAS-20260185,2026-08-14,2026-08-25,Salud,Exámenes médicos,Call Center,Lima,Ana Torres,Cerrado,11,7,Sí,5241.46,0.0
+CAS-20260186,2026-09-28,2026-10-08,Salud,Exámenes médicos,Web Clientes,Arequipa,Carlos Quispe,Aprobado,10,7,Sí,3891.71,0.0
+CAS-20260187,2026-11-03,2026-11-17,Hogar,Cerrajero de emergencia,Web Clientes,Lima,Lucía Paredes,Cerrado,14,5,Sí,7066.87,0.0
+CAS-20260188,2026-10-21,2026-10-23,Vehicular,Daño a terceros,App Móvil,Arequipa,Valeria Huamán,Cerrado,2,5,No,10649.19,0.0
+CAS-20260189,2026-11-06,2026-11-07,Hogar,Corto circuito,Agencia,Lima,Valeria Huamán,Cerrado,1,5,No,5376.31,0.0
+CAS-20260190,2026-11-28,,Hogar,Corto circuito,Web Clientes,La Libertad,Diego Mendoza,Observado,2,5,No,8513.44,0.0
+CAS-20260191,2026-10-06,2026-10-17,Vida,Solicitud de beneficio,Web Clientes,Lima,Carlos Quispe,Aprobado,11,10,Sí,27767.39,23602.28
+CAS-20260192,2026-11-15,2026-11-22,Salud,Exámenes médicos,App Móvil,Lima,Lucía Paredes,Cerrado,7,7,No,4511.34,0.0
+CAS-20260193,2026-09-14,2026-09-27,Hogar,Cerrajero de emergencia,Call Center,Piura,Lucía Paredes,Cerrado,13,5,Sí,10764.76,0.0
+CAS-20260194,2026-09-22,2026-10-01,Vida,Consulta de cobertura,App Móvil,Lima,Ana Torres,Aprobado,9,10,No,37619.59,37619.59
+CAS-20260195,2026-11-11,,Vida,Solicitud de beneficio,Call Center,Lima,Valeria Huamán,En revisión,3,10,No,3487.51,0.0
+CAS-20260196,2026-08-21,,Salud,Exámenes médicos,App Móvil,Lima,Diego Mendoza,En revisión,2,7,No,113.26,0.0
+CAS-20260197,2026-10-09,,Salud,Farmacia,Call Center,Cusco,Diego Mendoza,En revisión,12,7,Sí,6268.33,0.0
+CAS-20260198,2026-12-03,2026-12-17,Vehicular,Siniestro parcial,Call Center,Lima,Ana Torres,Aprobado,14,5,Sí,15921.62,15921.62
+CAS-20260199,2026-11-29,2026-12-09,Vehicular,Daño a terceros,Agencia,Lima,Lucía Paredes,Cerrado,10,5,Sí,10374.53,0.0
+CAS-20260200,2026-10-11,2026-10-16,Vida,Actualización beneficiario,Web Clientes,Arequipa,Valeria Huamán,Aprobado,5,10,No,42701.93,29891.35
+CAS-20260201,2026-11-08,2026-11-19,Vehicular,Asistencia grúa,App Móvil,Lima,Lucía Paredes,Cerrado,11,5,Sí,14307.05,0.0
+CAS-20260202,2026-11-22,2026-12-03,Salud,Exámenes médicos,Call Center,Arequipa,Diego Mendoza,Cerrado,11,7,Sí,636.86,0.0
+CAS-20260203,2026-09-11,2026-09-26,Salud,Exámenes médicos,Web Clientes,Piura,Ana Torres,Cerrado,15,7,Sí,4919.12,0.0
+CAS-20260204,2026-11-05,2026-11-09,Vida,Solicitud de beneficio,Call Center,Lima,Lucía Paredes,Cerrado,4,10,No,23804.35,0.0
+CAS-20260205,2026-09-25,,Vida,Solicitud de beneficio,App Móvil,Cusco,Lucía Paredes,En revisión,3,10,No,47910.67,0.0
+CAS-20260206,2026-11-13,,Hogar,Cerrajero de emergencia,Web Clientes,Lima,Diego Mendoza,En revisión,10,5,Sí,9933.4,0.0
+CAS-20260207,2026-08-23,2026-08-30,Vehicular,Daño a terceros,Web Clientes,Lima,Valeria Huamán,Cerrado,7,5,Sí,10458.18,0.0
+CAS-20260208,2026-10-10,2026-10-25,Vida,Solicitud de beneficio,Web Clientes,Arequipa,Valeria Huamán,Cerrado,15,10,Sí,40625.91,0.0
+CAS-20260209,2026-11-09,2026-11-18,Hogar,Robo doméstico,Call Center,Arequipa,Lucía Paredes,Cerrado,9,5,Sí,9824.97,0.0
+  CAS-20260210  ,2026-08-16,2026-08-19,Vehicular,Siniestro parcial,Web Clientes,La Libertad,Valeria Huamán,Aprobado,3,5,No,,12428.72
+CAS-20260211,2026-09-25,2026-10-08,Hogar,Corto circuito,Agencia,La Libertad,Diego Mendoza,Aprobado,13,5,Sí,5465.17,3825.62
+CAS-20260212,2026-10-15,2026-10-23,Salud,Emergencia clínica,App Móvil,Piura,Diego Mendoza,Cerrado,8,7,Sí,5439.55,0.0
+CAS-20260213,2026-09-26,,Vida,Actualización beneficiario,Call Center,Lima,Valeria Huamán,Observado,8,10,No,23570.64,0.0
+CAS-20260214,2026-11-15,2026-11-16,Salud,Reembolso consulta,App Móvil,Arequipa,Valeria Huamán,Aprobado,1,7,No,1625.08,1625.08
+CAS-20260215,2026-09-09,,Vehicular,Daño a terceros,Call Center,La Libertad,Ana Torres,Observado,13,5,Sí,8097.69,0.0
+CAS-20260216,2026-09-18,,Vehicular,Robo de accesorios,Web Clientes,Lima,Valeria Huamán,En revisión,12,5,Sí,12220.19,0.0
+CAS-20260217,2026-09-16,2026-09-22,Vida,Consulta de cobertura,Broker,Lima,Diego Mendoza,Cerrado,6,10,No,31673.66,0.0
+CAS-20260218,2026-11-17,,Hogar,Filtración de agua,Broker,Piura,Diego Mendoza,En revisión,11,5,Sí,5083.45,0.0
+CAS-20260219,2026-09-16,2026-09-21,Hogar,Corto circuito,Agencia,Lima,Carlos Quispe,Aprobado,5,5,No,9698.45,9698.45
+CAS-20260220,2026-10-30,2026-11-14,Hogar,Corto circuito,Web Clientes,Lima,Lucía Paredes,Cerrado,15,5,Sí,10188.53,0.0
+CAS-20260221,2026-08-14,2026-08-21,Salud,Reembolso consulta,App Móvil,Arequipa,Valeria Huamán,Aprobado,7,7,No,5245.86,0.0
+CAS-20260222,2026-12-03,2026-12-10,Salud,Farmacia,App Móvil,Cusco,Lucía Paredes,Cerrado,7,7,No,6256.54,0.0
+CAS-20260223,2026-12-04,2026-12-15,Hogar,Corto circuito,Call Center,La Libertad,Diego Mendoza,Cerrado,11,5,Sí,9339.84,0.0
+CAS-20260224,2026-10-07,2026-10-23,Vida,Actualización beneficiario,App Móvil,Lima,Diego Mendoza,Cerrado,16,10,Sí,38319.82,0.0
+CAS-20260225,2026-11-11,2026-11-20,Salud,Emergencia clínica,Web Clientes,Lima,Carlos Quispe,Cerrado,9,7,Sí,3632.26,0.0
+CAS-20260226,2026-10-20,,Hogar,Cerrajero de emergencia,App Móvil,Lima,Diego Mendoza,Observado,16,5,Sí,6675.11,0.0
+CAS-20260227,2026-10-06,2026-10-18,Vida,Actualización beneficiario,Agencia,Lima,Diego Mendoza,Cerrado,12,10,Sí,9294.02,0.0
+CAS-20260228,2026-10-15,2026-10-18,Hogar,Corto circuito,Broker,Lima,Ana Torres,Cerrado,3,5,No,11350.48,0.0
+CAS-20260229,2026-11-07,2026-11-14,Vehicular,Daño a terceros,App Móvil,Arequipa,Ana Torres,Cerrado,7,5,Sí,9276.19,0.0
+CAS-20260230,2026-08-10,2026-08-19,Hogar,Robo doméstico,App Móvil,Lima,Diego Mendoza,Cerrado,9,5,Sí,6498.5,0.0
+CAS-20260231,2026-09-08,2026-09-17,Hogar,Corto circuito,App Móvil,Lima,Carlos Quispe,Cerrado,9,5,Sí,9810.29,0.0
+CAS-20260232,2026-09-09,2026-09-17,Hogar,Filtración de agua,Web Clientes,Lima,Valeria Huamán,Aprobado,8,5,Sí,3704.7,3704.7
+CAS-20260233,2026-08-16,,Vehicular,Siniestro parcial,Web Clientes,Lima,Diego Mendoza,En revisión,11,5,Sí,3374.92,0.0
+CAS-20260234,2026-12-01,,Hogar,Cerrajero de emergencia,Call Center,Cusco,Ana Torres,En revisión,0,5,No,2872.73,0.0
+CAS-20260235,2026-12-02,,Hogar,Cerrajero de emergencia,App Móvil,Lima,Lucía Paredes,En revisión,10,5,Sí,539.89,0.0
+CAS-20260236,2026-12-05,2026-12-11,Vida,Consulta de cobertura,Broker,Arequipa,Diego Mendoza,Cerrado,6,10,No,28633.95,0.0
+CAS-20260237,2026-10-12,,Hogar,Cerrajero de emergencia,Web Clientes,La Libertad,Ana Torres,Observado,12,5,Sí,786.3,0.0
+CAS-20260238,2026-09-28,2026-10-09,Vehicular,Asistencia grúa,Call Center,Arequipa,Valeria Huamán,Aprobado,11,5,Sí,872.89,741.96
+CAS-20260239,2026-10-03,2026-10-16,Hogar,Robo doméstico,App Móvil,Arequipa,Diego Mendoza,Cerrado,13,5,Sí,1165.48,0.0
+  CAS-20260240  ,2026-11-11,2026-11-23,Salud,Reembolso consulta,App Móvil,Lima,Carlos Quispe,Cerrado,12,7,Sí,,0.0
+CAS-20260241,2026-08-20,2026-09-04,Vida,Actualización beneficiario,Web Clientes,Lima,Carlos Quispe,Cerrado,15,10,Sí,28292.27,0.0
+CAS-20260242,2026-10-24,,Vehicular,Siniestro parcial,App Móvil,Arequipa,Valeria Huamán,Observado,13,5,Sí,567.81,0.0
+CAS-20260243,2026-08-30,2026-09-09,Vehicular,Robo de accesorios,Call Center,Lima,Diego Mendoza,Cerrado,10,5,Sí,5087.38,0.0
+CAS-20260244,2026-09-24,2026-10-02,Salud,Farmacia,App Móvil,Lima,Ana Torres,Cerrado,8,7,Sí,4708.17,0.0
+CAS-20260245,2026-09-20,,Salud,Farmacia,App Móvil,Lima,Diego Mendoza,Observado,13,7,Sí,5242.17,0.0
+CAS-20260246,2026-08-26,2026-09-02,Vida,Actualización beneficiario,Agencia,Cusco,Valeria Huamán,Cerrado,7,10,No,24471.48,0.0
+CAS-20260247,2026-10-21,,Hogar,Cerrajero de emergencia,App Móvil,Arequipa,Diego Mendoza,Observado,11,5,Sí,4606.26,0.0
+CAS-20260248,2026-10-17,2026-10-18,Hogar,Cerrajero de emergencia,App Móvil,Arequipa,Valeria Huamán,Cerrado,1,5,No,11443.1,0.0
+CAS-20260249,2026-11-21,,Salud,Farmacia,Agencia,Cusco,Ana Torres,Observado,14,7,Sí,4400.52,0.0
+CAS-20260250,2026-11-18,2026-12-03,Vida,Consulta de cobertura,App Móvil,Lima,Diego Mendoza,Cerrado,15,10,Sí,49544.33,0.0
+CAS-20260251,2026-11-06,2026-11-09,Hogar,Robo doméstico,Web Clientes,La Libertad,Lucía Paredes,Aprobado,3,5,No,1446.03,1446.03
+CAS-20260252,2026-11-13,2026-11-27,Vida,Consulta de cobertura,Call Center,Lima,Diego Mendoza,Cerrado,14,10,Sí,6191.28,0.0
+CAS-20260253,2026-11-05,,Salud,Exámenes médicos,Web Clientes,Lima,Valeria Huamán,En revisión,5,7,No,6485.25,0.0
+CAS-20260254,2026-09-22,2026-10-07,Vida,Actualización beneficiario,Broker,Lima,Carlos Quispe,Cerrado,15,10,Sí,39429.23,0.0
+CAS-20260255,2026-09-18,2026-09-20,Vida,Actualización beneficiario,App Móvil,La Libertad,Diego Mendoza,Cerrado,2,10,No,40699.11,0.0
+CAS-20260256,2026-10-14,2026-10-20,Vida,Solicitud de beneficio,App Móvil,La Libertad,Carlos Quispe,Cerrado,6,10,No,17218.49,0.0
+CAS-20260257,2026-10-29,,Hogar,Corto circuito,Agencia,Arequipa,Carlos Quispe,En revisión,6,5,Sí,495.93,0.0
+CAS-20260258,2026-09-04,2026-09-07,Salud,Farmacia,Call Center,Lima,Carlos Quispe,Cerrado,3,7,No,3786.57,0.0
+CAS-20260259,2026-11-02,2026-11-13,Salud,Emergencia clínica,Web Clientes,Lima,Lucía Paredes,Aprobado,11,7,Sí,3912.55,0.0
+CAS-20260260,2026-11-21,,Vehicular,Asistencia grúa,Web Clientes,Lima,Carlos Quispe,En revisión,12,5,Sí,5599.9,0.0
+CAS-20260261,2026-09-01,2026-09-06,Vehicular,Robo de accesorios,Web Clientes,Lima,Ana Torres,Cerrado,5,5,No,9366.06,0.0
+CAS-20260262,2026-11-05,2026-11-11,Salud,Farmacia,Web Clientes,Lima,Valeria Huamán,Aprobado,6,7,No,3642.54,2549.78
+CAS-20260263,2026-08-10,,Salud,Emergencia clínica,Agencia,Arequipa,Lucía Paredes,En revisión,3,7,No,5313.69,0.0
+CAS-20260264,2026-10-10,2026-10-11,Hogar,Robo doméstico,Call Center,Lima,Diego Mendoza,Cerrado,1,5,No,9581.19,0.0
+CAS-20260265,2026-10-20,,Vehicular,Asistencia grúa,App Móvil,Lima,Diego Mendoza,Observado,16,5,Sí,10052.67,0.0
+CAS-20260266,2026-10-17,,Vehicular,Asistencia grúa,Agencia,Cusco,Lucía Paredes,Observado,2,5,No,13764.07,0.0
+CAS-20260267,2026-09-16,2026-09-18,Salud,Farmacia,App Móvil,Cusco,Carlos Quispe,Aprobado,2,7,No,2967.28,2522.19
+CAS-20260268,2026-09-04,,Vehicular,Daño a terceros,Agencia,Lima,Carlos Quispe,Observado,12,5,Sí,15547.51,0.0
+CAS-20260269,2026-11-20,2026-12-02,Hogar,Corto circuito,Call Center,La Libertad,Carlos Quispe,Cerrado,12,5,Sí,6457.53,0.0
+CAS-20260270,2026-09-12,2026-09-16,Salud,Emergencia clínica,Broker,Lima,Valeria Huamán,Aprobado,4,7,No,950.48,665.34
+CAS-20260271,2026-08-27,,Vida,Solicitud de beneficio,App Móvil,Cusco,Carlos Quispe,Observado,8,10,No,38312.21,0.0
+CAS-20260272,2026-09-26,,Hogar,Corto circuito,Call Center,Lima,Diego Mendoza,En revisión,10,5,Sí,9565.99,0.0
+CAS-20260273,2026-10-10,2026-10-11,Hogar,Cerrajero de emergencia,Call Center,Cusco,Diego Mendoza,Cerrado,1,5,No,10446.56,0.0
+CAS-20260274,2026-11-18,,Vehicular,Daño a terceros,Call Center,Arequipa,Ana Torres,En revisión,3,5,No,17437.47,0.0
+CAS-20260275,2026-10-21,2026-11-06,Hogar,Cerrajero de emergencia,Web Clientes,Lima,Valeria Huamán,Cerrado,16,5,Sí,9491.4,0.0
+  CAS-20260276  ,2026-08-11,2026-08-17,Vehicular,Siniestro parcial,App Móvil,La Libertad,Diego Mendoza,Cerrado,6,5,Sí,,0.0
+CAS-20260277,2026-08-29,2026-09-07,Hogar,Corto circuito,Broker,Cusco,Lucía Paredes,Aprobado,9,5,Sí,1256.08,1067.67
+CAS-20260278,2026-10-28,2026-11-05,Vida,Solicitud de beneficio,Broker,Lima,Diego Mendoza,Cerrado,8,10,No,22032.32,0.0
+CAS-20260279,2026-09-06,,Vehicular,Siniestro parcial,App Móvil,Lima,Valeria Huamán,En revisión,7,5,Sí,513.91,0.0
+CAS-20260280,2026-09-27,2026-10-01,Vehicular,Daño a terceros,Call Center,Lima,Carlos Quispe,Cerrado,4,5,No,2171.51,0.0
+CAS-20260281,2026-10-30,2026-11-04,Vida,Consulta de cobertura,Web Clientes,La Libertad,Carlos Quispe,Aprobado,5,10,No,4352.17,0.0
+CAS-20260282,2026-12-04,2026-12-19,Salud,Farmacia,Web Clientes,Lima,Carlos Quispe,Cerrado,15,7,Sí,5600.96,0.0
+CAS-20260283,2026-09-22,2026-10-03,Vehicular,Robo de accesorios,Agencia,Arequipa,Diego Mendoza,Aprobado,11,5,Sí,14312.5,14312.5
+CAS-20260284,2026-09-14,,Vehicular,Robo de accesorios,Call Center,Arequipa,Valeria Huamán,Observado,1,5,No,15315.3,0.0
+CAS-20260285,2026-09-15,,Vida,Consulta de cobertura,Web Clientes,Lima,Diego Mendoza,En revisión,12,10,Sí,44997.72,0.0
+CAS-20260286,2026-08-18,,Hogar,Robo doméstico,App Móvil,Lima,Valeria Huamán,En revisión,0,5,No,11844.56,0.0
+CAS-20260287,2026-10-17,,Salud,Farmacia,Agencia,Arequipa,Lucía Paredes,En revisión,12,7,Sí,3103.91,0.0
+CAS-20260288,2026-08-14,2026-08-27,Vehicular,Siniestro parcial,Call Center,Lima,Carlos Quispe,Aprobado,13,5,Sí,9291.68,0.0
+CAS-20260289,2026-08-28,2026-09-07,Hogar,Robo doméstico,App Móvil,Lima,Valeria Huamán,Cerrado,10,5,Sí,1086.41,0.0
+CAS-20260290,2026-09-17,,Salud,Emergencia clínica,Web Clientes,Arequipa,Ana Torres,En revisión,11,7,Sí,6201.01,0.0
+CAS-20260291,2026-10-25,2026-10-31,Salud,Reembolso consulta,Broker,Lima,Valeria Huamán,Cerrado,6,7,No,846.82,0.0
+CAS-20260292,2026-11-17,,Vehicular,Robo de accesorios,Web Clientes,Lima,Valeria Huamán,Observado,9,5,Sí,3296.9,0.0
+CAS-20260293,2026-09-20,,Vida,Solicitud de beneficio,Agencia,La Libertad,Ana Torres,Observado,9,10,No,26668.86,0.0
+CAS-20260294,2026-11-26,,Vehicular,Daño a terceros,Web Clientes,Lima,Diego Mendoza,En revisión,5,5,No,3126.52,0.0
+CAS-20260295,2026-09-09,2026-09-21,Vehicular,Robo de accesorios,Call Center,Lima,Ana Torres,Cerrado,12,5,Sí,7109.59,0.0
+CAS-20260296,2026-09-12,,Vehicular,Daño a terceros,App Móvil,Lima,Lucía Paredes,Observado,12,5,Sí,2457.43,0.0
+CAS-20260297,2026-09-29,2026-10-14,Vehicular,Robo de accesorios,App Móvil,Lima,Ana Torres,Cerrado,15,5,Sí,15635.47,0.0
+CAS-20260298,2026-09-03,2026-09-13,Vida,Actualización beneficiario,App Móvil,Lima,Lucía Paredes,Cerrado,10,10,No,37239.22,0.0
+CAS-20260299,2026-11-10,2026-11-18,Vida,Solicitud de beneficio,Broker,Piura,Carlos Quispe,Aprobado,8,10,No,8377.75,5864.42
+CAS-20260300,2026-08-09,,Vida,Solicitud de beneficio,Agencia,Cusco,Lucía Paredes,Observado,13,10,Sí,42601.29,0.0
